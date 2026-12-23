@@ -1,0 +1,5 @@
+node_modules/
+.DS_Store
+# A backup file holds real data
+assistant-backup*.json
+Passwords.txt
